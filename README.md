@@ -8,6 +8,7 @@ Claude framework 的 distribution repo。存放透過短指令載入 Claude chat
 |------|------|---------|------|
 | `handoff-snippet-for-other-chats.md` | v1.1 | `/fw-init` | Base marker schema — ChatBriefing block、ArchiveReady/ArchivePending markers、預設 CA 行為 |
 | `ca-advisor-mode.md` | v1.0-draft | `/fw-advisor` | Advisor 行為總綱 — briefing 寫作 guidelines、information flow discipline、reconnaissance discipline |
+| `fw-handoff-protocol.md` | v1.0 | `/fw-handoff` | `/fw-handoff` short-trigger 的行為規範 — fetch 後 CA 進入 [ChatBriefing] 產出 binding 狀態,先 readback 規則再產 briefing |
 
 ## 使用方式
 
